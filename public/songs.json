@@ -1,0 +1,100 @@
+[
+  {
+    "id": "s1",
+    "title": "Midnight Drive",
+    "artist": "Nova Collective",
+    "genre": "Synthwave",
+    "duration": 214
+  },
+  {
+    "id": "s2",
+    "title": "Paper Lanterns",
+    "artist": "Harbor Lights",
+    "genre": "Indie Folk",
+    "duration": 198
+  },
+  {
+    "id": "s3",
+    "title": "Electric Bloom",
+    "artist": "Vela Park",
+    "genre": "Electronic",
+    "duration": 243
+  },
+  {
+    "id": "s4",
+    "title": "Low Tide",
+    "artist": "Harbor Lights",
+    "genre": "Indie Folk",
+    "duration": 187
+  },
+  {
+    "id": "s5",
+    "title": "Concrete Skyline",
+    "artist": "Ruin Avenue",
+    "genre": "Hip-Hop",
+    "duration": 221
+  },
+  {
+    "id": "s6",
+    "title": "Glass Houses",
+    "artist": "Nova Collective",
+    "genre": "Synthwave",
+    "duration": 256
+  },
+  {
+    "id": "s7",
+    "title": "Velvet Horizon",
+    "artist": "Mira Sol",
+    "genre": "R&B",
+    "duration": 209
+  },
+  {
+    "id": "s8",
+    "title": "Static & Stars",
+    "artist": "Vela Park",
+    "genre": "Electronic",
+    "duration": 232
+  },
+  {
+    "id": "s9",
+    "title": "Borrowed Time",
+    "artist": "Ruin Avenue",
+    "genre": "Hip-Hop",
+    "duration": 198
+  },
+  {
+    "id": "s10",
+    "title": "Quiet Rooms",
+    "artist": "Mira Sol",
+    "genre": "R&B",
+    "duration": 264
+  },
+  {
+    "id": "s11",
+    "title": "Northbound",
+    "artist": "Harbor Lights",
+    "genre": "Indie Folk",
+    "duration": 175
+  },
+  {
+    "id": "s12",
+    "title": "Afterglow",
+    "artist": "Nova Collective",
+    "genre": "Synthwave",
+    "duration": 229
+  },
+  {
+    "id": "s13",
+    "title": "Marble Floors",
+    "artist": "Ruin Avenue",
+    "genre": "Hip-Hop",
+    "duration": 205
+  },
+  {
+    "id": "s14",
+    "title": "Blue Hour",
+    "artist": "Vela Park",
+    "genre": "Electronic",
+    "duration": 247
+  }
+]
